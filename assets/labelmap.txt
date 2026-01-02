@@ -1,0 +1,27 @@
+bicycle
+car
+motorcycle
+bus
+train
+truck
+traffic light
+stop sign
+parking meter
+fire hydrant
+road
+sidewalk
+crosswalk
+street sign
+speed limit sign
+pedestrian
+fence
+pole
+bench
+barrier
+construction cone
+construction sign
+overpass
+bridge
+tunnel
+parking lot
+roundabout
